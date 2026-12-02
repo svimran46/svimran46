@@ -8,6 +8,7 @@ Android and web developer from Malaysia. I build small, focused apps that do one
 |---|---|---|
 | [**ClipSnap**](https://github.com/svimran46/ClipSnap) | Share a YouTube/Facebook video, pick a start and end time, and download just that clip on your phone. | Kotlin · Jetpack Compose · yt-dlp · FFmpeg |
 | [**Cache Cleaner**](https://github.com/svimran46/CacheCleaner) | Clears the cache of every installed app in one tap, without root or a PC, using the phone's own Wireless debugging. | Java · ADB · Shizuku |
+| [**LyricWave**](https://github.com/svimran46/LyricWave) | Listens to the music playing around you, recognises the song and shows its lyrics in sync as an animated reel. | JavaScript · Web Audio · Android |
 
 Download the APKs from each project's **Releases** page.
 
